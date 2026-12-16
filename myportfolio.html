@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abdul Raziya Begum | Portfolio</title>
+
+<style>
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5F3EE;
+    color: #26364A;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #14243A;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 40px 25px;
+    border-right: 3px solid #B99A61;
+}
+
+.sidebar h2 {
+    color: #C4A875;
+    margin-bottom: 50px;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.sidebar p {
+    color: #AAB5C4;
+    font-size: 12px;
+    margin-top: -40px;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 14px 10px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #C4A875;
+    background: #243850;
+    padding-left: 18px;
+}
+
+/* MAIN */
+main {
+    margin-left: 240px;
+}
+
+/* HOME */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    background: linear-gradient(120deg, #E9E6DF, #F8F7F3);
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.home small {
+    color: #A18450;
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.home h1 {
+    font-size: 56px;
+    margin: 25px 0;
+    line-height: 1.2;
+    color: #14243A;
+}
+
+.home h1 span {
+    color: #A18450;
+}
+
+.home h3 {
+    font-size: 25px;
+    color: #34465C;
+    font-weight: 500;
+}
+
+.home p {
+    line-height: 2;
+    margin-top: 25px;
+    color: #586477;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: #14243A;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 32px;
+    margin-top: 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #A18450;
+    color: #FFFFFF;
+}
+
+/* COMMON SECTIONS */
+section:not(.home) {
+    padding: 85px 80px;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #14243A;
+    font-weight: 700;
+}
+
+.heading span {
+    color: #A18450;
+}
+
+/* ABOUT */
+.about {
+    background: #FFFFFF;
+}
+
+.about p {
+    line-height: 2;
+    color: #586477;
+    max-width: 900px;
+    font-size: 16px;
+}
+
+/* EDUCATION */
+.education {
+    background: #F5F3EE;
+}
+
+.edu-item {
+    border-left: 4px solid #B99A61;
+    padding: 15px 25px;
+    margin-bottom: 30px;
+}
+
+.edu-item h3 {
+    margin-bottom: 10px;
+    color: #14243A;
+    font-size: 21px;
+}
+
+.edu-item p {
+    color: #586477;
+    line-height: 1.9;
+}
+
+/* SKILLS */
+.skills {
+    background: #FFFFFF;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    padding: 15px 25px;
+    background: #F0EEE8;
+    color: #14243A;
+    border-radius: 4px;
+    font-weight: 600;
+    border-bottom: 3px solid #B99A61;
+    transition: 0.3s;
+}
+
+.skill-list span:hover {
+    background: #14243A;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+/* INTERNSHIP */
+.internship {
+    background: #F5F3EE;
+}
+
+.internship h3 {
+    color: #14243A;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.internship p {
+    line-height: 2;
+    color: #586477;
+    max-width: 850px;
+}
+
+/* CERTIFICATIONS */
+.certifications {
+    background: #FFFFFF;
+}
+
+.certifications p {
+    line-height: 2.5;
+    color: #34465C;
+    font-size: 17px;
+}
+
+/* PROJECTS */
+.projects {
+    background: #F5F3EE;
+}
+
+.projects h3 {
+    color: #14243A;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.projects p {
+    line-height: 2;
+    color: #586477;
+    max-width: 850px;
+}
+
+/* HOBBIES */
+.hobbies {
+    background: #FFFFFF;
+}
+
+.hobbies p {
+    color: #586477;
+    line-height: 2.5;
+    font-size: 16px;
+}
+
+/* CONTACT */
+.contact {
+    background: #14243A;
+    color: #FFFFFF;
+}
+
+.contact .heading {
+    color: #FFFFFF;
+}
+
+.contact p {
+    margin: 22px 0;
+    color: #E2E5EA;
+    font-size: 16px;
+}
+
+.contact a {
+    color: #C4A875;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #FFFFFF;
+}
+
+.contact .btn {
+    background: #B99A61;
+    color: #14243A;
+}
+
+.contact .btn:hover {
+    background: #FFFFFF;
+}
+
+/* FOOTER */
+footer {
+    background: #0D1929;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width: 750px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 50px;
+    }
+
+    .sidebar p {
+        margin-top: -40px;
+        margin-bottom: 20px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 9px;
+        margin: 3px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .home {
+        padding: 50px 25px;
+        min-height: 80vh;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+    .home h3 {
+        font-size: 21px;
+    }
+
+    section:not(.home) {
+        padding: 55px 25px;
+    }
+
+    .heading {
+        font-size: 29px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <h2>RAZIYA.</h2>
+    <p>FULL STACK DEVELOPER</p>
+
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#internship">Internship</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#hobbies">Interests</a>
+    <a href="#contact">Contact</a>
+
+</div>
+
+<main>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <small>WELCOME TO MY PORTFOLIO</small>
+
+        <h1>Hello, I'm <span>Abdul Raziya Begum</span></h1>
+
+        <h3>Aspiring Full Stack Developer</h3>
+
+        <p>
+            I am a Computer Science student from Vijayawada,
+            passionate about technology, programming and
+            web development. I enjoy exploring new technologies
+            and creating meaningful digital experiences.
+            My goal is to become a skilled Full Stack Developer
+            and continuously grow in the IT industry.
+        </p>
+
+        <a href="#about" class="btn">DISCOVER MORE</a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        I am Abdul Raziya Begum from Vijayawada, Andhra Pradesh.
+        Currently, I am pursuing B.Sc Computer Science at
+        Maris Stella College. I have knowledge of Python,
+        HTML, CSS, JavaScript, SQL and MySQL.
+
+        I am interested in Full Stack Development and
+        continuously working to improve my technical knowledge.
+        I enjoy learning new technologies, solving problems
+        and exploring creative ideas. I believe in continuous
+        learning and self-improvement.
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="edu-item">
+
+        <h3>B.Sc Computer Science</h3>
+        <p>Maris Stella College</p>
+        <p>2024 - 2027</p>
+
+    </div>
+
+    <div class="edu-item">
+
+        <h3>Intermediate</h3>
+        <p>Narayana Junior College, Vijayawada</p>
+        <p>2022 - 2024</p>
+
+    </div>
+
+    <div class="edu-item">
+
+        <h3>10th Standard</h3>
+        <p>Swarna Bharathi Smart School</p>
+        <p>2021 - 2022</p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+
+    <h2 class="heading">Technical <span>Skills</span></h2>
+
+    <div class="skill-list">
+
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>Git</span>
+        <span>VS Code</span>
+        <span>Responsive Web Design</span>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIP -->
+<section class="internship" id="internship">
+
+    <h2 class="heading">Internship <span>Experience</span></h2>
+
+    <h3>Cloud Computing Internship</h3>
+
+    <p>
+        Completed a short-term internship in Cloud Computing.
+        Gained introductory knowledge about cloud technology,
+        cloud services and their real-world applications.
+        This experience helped me understand the importance
+        of cloud computing in modern technology.
+    </p>
+
+</section>  
+
+<!-- CERTIFICATIONS -->
+<section class="certifications" id="certifications">
+
+    <h2 class="heading">My <span>Certifications</span></h2>
+
+    <p>01 &nbsp; MongoDB</p>
+
+    <p>02 &nbsp; Amazon Web Services (AWS)</p>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <h3>Currently Learning and Building</h3>
+
+    <p>
+        I am currently developing my programming and
+        web development skills. I am exploring new ideas
+        and working towards building useful applications.
+        My completed projects will be showcased here
+        in the future.
+    </p>
+
+</section>
+
+<!-- HOBBIES -->
+<section class="hobbies" id="hobbies">
+
+    <h2 class="heading">My <span>Interests</span></h2>
+
+    <p>
+        Drawing &nbsp; | &nbsp;
+        Learning New Things &nbsp; | &nbsp;
+        Reading Holy Book &nbsp; | &nbsp;
+        Prayer
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Get In <span>Touch</span></h2>
+
+    <p>
+        Email:
+        <a href="mailto:abdulraziyabegum10@gmail.com">
+        abdulraziyabegum10@gmail.com</a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:+918341265902">
+        +91 8341265902</a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/raziya101" target="_blank">
+        github.com/raziya101</a>
+    </p>
+
+    <p>Location: Vijayawada, Andhra Pradesh</p>
+
+    <a href="mailto:abdulraziyabegum10@gmail.com"
+       class="btn">CONTACT ME</a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 Abdul Raziya Begum. All Rights Reserved.</p>
+
+    <p>Designed with HTML and CSS</p>
+
+</footer>
+
+</main>
+
+</body>
+</html>
